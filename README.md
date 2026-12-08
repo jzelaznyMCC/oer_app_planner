@@ -46,4 +46,4 @@ Built to WCAG 2.1 AA: keyboard operable throughout with visible focus, semantic 
 
 ## License
 
-CC BY 4.0 — reuse and adapt with attribution.
+This application is adapted from oer_app_planner by Jennifer Hall-Cortland (https://github.com/jenniferhall-cortland/oer_app_planner), licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Modifications and additional content by Joseph Zelazny, Monroe Community College.
